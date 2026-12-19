@@ -25,6 +25,8 @@
 
 **第 4 步｜重启车机，重新打开车机商店**
  - 如果没有自动获取plainText及cipher，同时按住方向盘的拨打电话+左向10s以上，等待车机重启，重新打开车机商店
+ - <img width="769" height="781" alt="image" src="https://github.com/user-attachments/assets/0a1aba53-0340-4571-a6aa-7bb911e80006" />
+
 
 **第 5 步｜下载安装**
 
